@@ -441,6 +441,7 @@ _You can also find the most cited deep learning papers from [here](https://githu
 119.  [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist) - MNIST like fashion product dataset consisting of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated with a label from 10 classes.
 120.  [Large-scale Fashion (DeepFashion) Database](http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html) - Contains over 800,000 diverse fashion images. Each image in this dataset is labeled with 50 categories, 1,000 descriptive attributes, bounding box and clothing landmarks
 121.  [FakeNewsCorpus](https://github.com/several27/FakeNewsCorpus) - Contains about 10 million news articles classified using [opensources.co](http://opensources.co) types
+122.  [Present of AI Timeline Dataset](https://github.com/techa-ai/ai-timeline-dataset) Open CC BY 4.0 dataset of 5,200+ dated, source-linked AI industry events from 1,360+ publishers
 
 ### Conferences
 
